@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grow Up | Strategic Digital Growth</title>
+    <meta name="description" content="We build data-driven marketing ecosystems that turn strangers into partners.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome (Reliable Icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'], },
+                    colors: {
+                        brand: {
+                            orange: '#f97316',
+                            dark: '#020617',
+                            card: '#0f172a',
+                        },
+                        whatsapp: '#25D366'
+                    },
+                    animation: {
+                        'bounce-slow': 'bounce 3s infinite',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #020617; color: #f8fafc; }
+        .gradient-text {
+            background: linear-gradient(to right, #f97316, #fbbf24);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero-glow {
+            background: radial-gradient(circle at center, rgba(249, 115, 22, 0.15) 0%, rgba(2, 6, 23, 0) 70%);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-brand-orange selection:text-white">
+
+    <!-- NAVIGATION -->
+    <nav class="fixed w-full z-50 bg-brand-dark/80 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <!-- Logo: GrowUp (No Brackets) -->
+            <a href="#" class="text-2xl font-black tracking-tighter flex items-center hover:scale-105 transition-transform">
+                <span class="text-white">Grow</span><span class="text-brand-orange">Up</span>
+            </a>
+            
+            <div class="hidden md:flex space-x-8 text-sm font-medium text-slate-400">
+                <a href="#work" class="hover:text-white transition-colors">Our Work</a>
+                <a href="#philosophy" class="hover:text-white transition-colors">Philosophy</a>
+                <a href="#systems" class="hover:text-white transition-colors">The System</a>
+            </div>
+
+            <a href="#contact" class="px-6 py-2.5 bg-white text-brand-dark font-bold text-sm rounded hover:bg-brand-orange hover:text-white transition-all duration-300 flex items-center gap-2">
+                <i class="fa-solid fa-file-contract"></i> Audit My Strategy
+            </a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="relative pt-32 pb-20 md:pt-48 md:pb-32 px-6 hero-glow">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+            
+            <!-- Hero Copy -->
+            <div class="space-y-8">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-orange-500/30 bg-orange-500/10 text-brand-orange text-xs font-bold tracking-widest uppercase">
+                    <span class="relative flex h-2 w-2">
+                      <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-orange-400 opacity-75"></span>
+                      <span class="relative inline-flex rounded-full h-2 w-2 bg-orange-500"></span>
+                    </span>
+                    System Online
+                </div>
+                
+                <h1 class="text-5xl md:text-7xl font-black leading-[1.1]">
+                    STOP CHASING.<br>
+                    START <span class="gradient-text">ATTRACTING.</span>
+                </h1>
+                
+                <p class="text-lg text-slate-400 max-w-lg leading-relaxed border-l-2 border-brand-orange pl-6">
+                    Most agencies report on vanity metrics. We report on revenue. 
+                    We build data-driven ecosystems that make your brand magnetic to high-value clients.
+                </p>
+
+                <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                    <a href="#contact" class="px-8 py-4 bg-brand-orange text-white font-bold rounded text-center hover:bg-orange-600 transition-all shadow-lg shadow-orange-500/20">
+                        Scale Your Business
+                    </a>
+                    <a href="#work" class="px-8 py-4 border border-slate-700 text-slate-300 font-bold rounded text-center hover:border-white hover:text-white transition-all">
+                        View The Blueprint
+                    </a>
+                </div>
+            </div>
+
+            <!-- Hero Visual -->
+            <div class="relative group hidden md:block">
+                <div class="absolute -inset-1 bg-gradient-to-r from-orange-500 to-blue-600 rounded-xl blur opacity-25 group-hover:opacity-50 transition duration-1000"></div>
+                <div class="relative bg-brand-card border border-white/10 rounded-xl p-6 md:p-8 shadow-2xl">
+                    <div class="flex justify-between items-center mb-8 border-b border-white/5 pb-4">
+                        <div class="text-xs font-mono text-slate-500">DASHBOARD // Q4 GROWTH</div>
+                        <div class="flex gap-2">
+                            <div class="w-3 h-3 rounded-full bg-red-500"></div>
+                            <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+                            <div class="w-3 h-3 rounded-full bg-green-500"></div>
+                        </div>
+                    </div>
+                    <!-- Updated Metrics to Revenue & ROI -->
+                    <div class="grid grid-cols-2 gap-4 mb-8">
+                        <div class="bg-brand-dark p-4 rounded border border-white/5">
+                            <p class="text-slate-500 text-xs uppercase">Revenue Generated</p>
+                            <p class="text-2xl font-bold text-white mt-1">₹ 17 Lakh+ ↗</p>
+                        </div>
+                        <div class="bg-brand-dark p-4 rounded border border-white/5">
+                            <p class="text-slate-500 text-xs uppercase">Ad Spend ROI</p>
+                            <p class="text-2xl font-bold text-brand-orange mt-1">8X Return ↗</p>
+                        </div>
+                    </div>
+                    <div class="h-32 bg-brand-dark rounded border border-white/5 flex items-end justify-between px-4 pb-2 gap-2">
+                        <div class="w-full bg-slate-800 hover:bg-brand-orange transition-colors h-[40%] rounded-t"></div>
+                        <div class="w-full bg-slate-800 hover:bg-brand-orange transition-colors h-[60%] rounded-t"></div>
+                        <div class="w-full bg-slate-800 hover:bg-brand-orange transition-colors h-[50%] rounded-t"></div>
+                        <div class="w-full bg-brand-orange h-[90%] rounded-t relative">
+                            <div class="absolute -top-8 left-1/2 -translate-x-1/2 bg-white text-black text-[10px] font-bold px-2 py-1 rounded">NOW</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- PHILOSOPHY SECTION -->
+    <section id="philosophy" class="py-24 bg-brand-dark border-y border-white/5">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-6">Hope is not a strategy. ♟️</h2>
+            <p class="text-xl text-slate-400 leading-relaxed">
+                The "Post & Pray" method is dead. If you can't predict where your next lead is coming from, you don't have a business—you have a hobby. At Grow Up, we don't guess. We build engineered systems for growth.
+            </p>
+        </div>
+    </section>
+
+    <!-- SELECTED WORK / PORTFOLIO -->
+    <section id="work" class="py-24 bg-brand-card/30 border-y border-white/5">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16">
+                <div>
+                    <span class="text-brand-orange font-bold tracking-widest uppercase text-sm">Our Portfolio</span>
+                    <h2 class="text-3xl md:text-5xl font-black mt-2 text-white">Selected <span class="text-slate-500">Work.</span></h2>
+                </div>
+            </div>
+
+            <!-- Single Feature Project: Flyme Holidays -->
+            <div class="group relative rounded-2xl overflow-hidden border border-white/10 bg-brand-card hover:border-brand-orange/50 transition-all duration-500 shadow-2xl">
+                <div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-transparent to-transparent z-10 opacity-90"></div>
+                <!-- Travel Image Placeholder -->
+                <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?q=80&w=2070&auto=format&fit=crop" alt="Flyme Holidays" class="w-full h-[500px] object-cover transition duration-700 group-hover:scale-105 opacity-60 group-hover:opacity-100">
+                
+                <div class="absolute bottom-0 left-0 p-8 md:p-12 z-20 w-full">
+                    <div class="flex flex-col md:flex-row justify-between items-end gap-6">
+                        <div>
+                            <span class="inline-block bg-brand-orange/20 text-brand-orange text-xs font-bold uppercase tracking-wider mb-3 px-3 py-1 rounded-full border border-brand-orange/30">Travel & Tourism</span>
+                            <h3 class="text-4xl font-bold text-white mb-3">Flyme Holidays</h3>
+                            <p class="text-slate-300 text-base max-w-lg mb-6">A high-conversion landing page designed to capture holiday bookings. Integrated with WhatsApp for instant lead generation.</p>
+                            
+                            <!-- Links Section -->
+                            <div class="flex flex-wrap gap-4">
+                                <a href="https://flymeholidays.netlify.app" target="_blank" class="flex items-center gap-2 text-white bg-white/10 hover:bg-white/20 px-4 py-2 rounded-lg border border-white/10 transition backdrop-blur-md">
+                                    <i class="fa-solid fa-globe text-brand-orange"></i> Visit Website
+                                </a>
+                                <a href="https://instagram.com/flyme.holidays.in" target="_blank" class="flex items-center gap-2 text-white bg-white/10 hover:bg-white/20 px-4 py-2 rounded-lg border border-white/10 transition backdrop-blur-md">
+                                    <i class="fa-brands fa-instagram text-brand-orange"></i> @flyme.holidays.in
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-brand-orange p-4 rounded-full shadow-[0_0_20px_rgba(249,115,22,0.4)] group-hover:scale-110 transition duration-300">
+                            <i class="fa-solid fa-arrow-up-right-from-square text-white text-xl"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SYSTEMS GRID -->
+    <section id="systems" class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="mb-16">
+            <span class="text-brand-orange font-bold tracking-widest uppercase text-sm">Our Methodology</span>
+            <h2 class="text-4xl font-bold mt-2">The Growth Engine</h2>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="group p-8 bg-brand-card border border-white/5 rounded-2xl hover:border-brand-orange/50 transition-all duration-300">
+                <i class="fa-solid fa-crosshairs w-10 h-10 text-brand-orange mb-6 text-2xl"></i>
+                <h3 class="text-xl font-bold mb-4 text-white">Precision Targeting</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">
+                    We stop the whispering. We amplify your message to the exact decision-makers who need your product. No wasted ad spend.
+                </p>
+            </div>
+
+            <div class="group p-8 bg-brand-card border border-white/5 rounded-2xl hover:border-brand-orange/50 transition-all duration-300">
+                <i class="fa-solid fa-magnet w-10 h-10 text-brand-orange mb-6 text-2xl"></i>
+                <h3 class="text-xl font-bold mb-4 text-white">Magnetic Content</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">
+                    We turn your social presence into a trust-building asset. High-value content that positions you as the authority, not just a vendor.
+                </p>
+            </div>
+
+            <div class="group p-8 bg-brand-card border border-white/5 rounded-2xl hover:border-brand-orange/50 transition-all duration-300">
+                <i class="fa-solid fa-chart-line w-10 h-10 text-brand-orange mb-6 text-2xl"></i>
+                <h3 class="text-xl font-bold mb-4 text-white">Revenue Reporting</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">
+                    Your landlord doesn't accept "likes" as payment. We track everything back to one metric: ROI.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SATISFIED CLIENTS -->
+    <section id="clients" class="py-24 px-6 max-w-7xl mx-auto border-t border-white/5">
+        <div class="text-center mb-16">
+            <span class="text-brand-orange font-bold tracking-widest uppercase text-sm">Success Stories</span>
+            <h2 class="text-3xl md:text-5xl font-black mt-2">Satisfied <span class="gradient-text">Clients.</span></h2>
+        </div>
+
+        <div class="flex justify-center">
+            <!-- Client 1: Flyme Holidays -->
+            <div class="max-w-2xl w-full bg-brand-card p-10 rounded-2xl border border-white/5 relative hover:-translate-y-2 transition duration-300 shadow-xl">
+                <!-- Quote Icon -->
+                <div class="absolute -top-6 left-10 w-12 h-12 bg-brand-orange rounded-full flex items-center justify-center shadow-lg">
+                    <i class="fa-solid fa-quote-left text-white text-xl"></i>
+                </div>
+                
+                <p class="text-slate-300 mb-8 leading-relaxed text-lg italic pt-4">"The website Grow Up built for us completely changed how we get customers. Before, we relied on word of mouth. Now, people find us online and book directly via WhatsApp. Professional, fast, and exactly what we needed."</p>
+                
+                <div class="flex items-center gap-4 border-t border-white/5 pt-6">
+                    <div class="w-12 h-12 rounded-full bg-slate-700 flex items-center justify-center font-bold text-white text-lg">FH</div>
+                    <div>
+                        <h4 class="font-bold text-white text-base">Owner</h4>
+                        <p class="text-sm text-brand-orange font-medium">Flyme Holidays</p>
+                        <a href="https://flymeholidays.netlify.app" class="text-xs text-slate-500 hover:text-white transition">flymeholidays.netlify.app</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT / CTA SECTION -->
+    <section id="contact" class="py-24 px-6 relative overflow-hidden">
+        <!-- Background Gradient -->
+        <div class="absolute inset-0 bg-gradient-to-b from-brand-card to-brand-dark"></div>
+        
+        <div class="max-w-3xl mx-auto relative z-10 bg-black/40 backdrop-blur-lg border border-white/10 p-8 md:p-12 rounded-2xl">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-bold mb-4">Ready to Dominate the Board?</h2>
+                <p class="text-slate-400">Fill out the application below. We only work with businesses ready to scale.</p>
+            </div>
+
+            <form class="space-y-6">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-500 uppercase mb-2">Full Name</label>
+                        <input type="text" class="w-full bg-brand-dark border border-slate-700 text-white px-4 py-3 rounded focus:outline-none focus:border-brand-orange transition" placeholder="John Doe">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-500 uppercase mb-2">Company Name</label>
+                        <input type="text" class="w-full bg-brand-dark border border-slate-700 text-white px-4 py-3 rounded focus:outline-none focus:border-brand-orange transition" placeholder="Grow Up Intl.">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-slate-500 uppercase mb-2">What is your biggest marketing challenge?</label>
+                    <select class="w-full bg-brand-dark border border-slate-700 text-white px-4 py-3 rounded focus:outline-none focus:border-brand-orange transition">
+                        <option>I need more leads</option>
+                        <option>My ads aren't converting</option>
+                        <option>I need better brand awareness</option>
+                        <option>I have no strategy</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-slate-500 uppercase mb-2">Monthly Budget</label>
+                    <select class="w-full bg-brand-dark border border-slate-700 text-white px-4 py-3 rounded focus:outline-none focus:border-brand-orange transition">
+                        <option>$1,000 - $3,000</option>
+                        <option>$3,000 - $10,000</option>
+                        <option>$10,000+</option>
+                    </select>
+                </div>
+                
+                <button type="button" class="w-full bg-brand-orange text-white font-bold py-4 rounded hover:bg-orange-600 transition-all uppercase tracking-wide">
+                    Submit Application
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-white/5 bg-black py-12 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-xl font-bold tracking-tighter">Grow<span class="text-brand-orange">Up</span></div>
+            <div class="text-slate-600 text-sm">
+                &copy; 2025 Grow Up International. All Rights Reserved.
+            </div>
+            <div class="flex gap-6">
+                <a href="https://instagram.com/growup_intl" target="_blank" class="text-slate-500 hover:text-white transition"><i class="fa-brands fa-instagram text-lg"></i></a>
+                <a href="https://www.linkedin.com/in/prince-sahu-b531073a7?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" class="text-slate-500 hover:text-white transition"><i class="fa-brands fa-linkedin text-lg"></i></a>
+                <a href="#" class="text-slate-500 hover:text-white transition"><i class="fa-brands fa-twitter text-lg"></i></a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
